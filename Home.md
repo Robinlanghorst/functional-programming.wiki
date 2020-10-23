@@ -19,20 +19,20 @@ Daarnaast heb ik de college's terug gekeken van de afgelopen 2 dagen om bij te b
 
 Deze dag ben ik begonnen met het kiezen van categorieën op te schonen. Eerst ben ik begonnen met de oogkleur en daarna heb ik voor de 'watWilJeWorden' categorie gekozen. Zoals verwacht liep ik vast op de oogkleuren hoe ik de woorden en rgb codes om kan zetten naar hexcodes. Vervolgens heb ik Sergio gebeld hoe hij dit heeft gedaan en dat was als volgt:
 
-// Source: https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb
-/* function componentToHex (c) {
-    let hex = c.toString(16);
-    return hex.length == 1 ? "0" + hex : hex;
-}
+`// Source: https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb`
+`/* function componentToHex (c) {`
+    `let hex = c.toString(16);`
+    `return hex.length == 1 ? "0" + hex : hex;`
+`}`
 
-function rgbToHex(r, g, b) {
-    return componentToHex(r) + componentToHex(g) + componentToHex(b);
-} */
+`function rgbToHex(r, g, b) {`
+    `return componentToHex(r) + componentToHex(g) + componentToHex(b);`
+`} */`
 
 Verder heb ik gekeken naar verschillende manieren om de woorden te veranderen naar hexcodes en dat heb ik gedaan door een replace all met de hexcodes van de woorden op te zoeken en die in een variabele te stoppen.
 
-var hexBlue = "0087fe"
-.replace("BLAUW", hexBlue)
+`var hexBlue = "0087fe"
+.replace("BLAUW", hexBlue)`
 
 
 #  23-10-2020
