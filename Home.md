@@ -36,7 +36,7 @@ Verder heb ik gekeken naar verschillende manieren om de woorden te veranderen na
 
 
 #  23-10-2020
-
+Als eerst probeerde ik een local host te starten via de terminal. Na enkele foutmeldingen was het probleem dat ik dacht python geinstalleerd de hebben in visual studio code. Echter moest ik dit op m'n desktop installeren om hem aan de praat te krijgen.
 Hier ben ik begonnen met de watWilJeWorden categorie. Het eerste idee was om de input te veranderen zoals de oogkleuren maar ik kwam er snel achter dat dit erg onhandig is en dat ik naar een andere oplossing moet zoeken.
 
 _Dit was het eerste concept_
