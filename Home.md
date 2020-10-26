@@ -75,3 +75,9 @@ _functie waar ik momenteel aan werk_
 `console.log(replaceAll)`
 
 
+# 26-10-2020
+
+Vandaag zijn we begonnen met het brainstormen over een interessant concept op basis van de datasheets die we hebben verkregen via het RDW. In de ochtend hebben we een uitleg gekregen over promises, fetch, Async en API's. 
+Een van de interessante thema's met betrekking tot parkeren zijn
+1. Elektrisch parkeren, zijn er genoeg laadpalen in Amsterdam voor de hoeveelheid elektrische auto's en hoe groot is het percentage van de auto's die in Amsterdam geparkeerd zijn elektrisch? (Amsterdam moet binnen de bebouwde kom vanaf 2030 volledig elektrisch zijn. Hoe staat het er nu voor?)
+2.
